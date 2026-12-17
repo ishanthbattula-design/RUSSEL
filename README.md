@@ -1,39 +1,129 @@
 # RUSSEL
 
-This template should help get you started developing with Vue 3 in Vite.
+**A modern Markdown writing and preview workspace.**
 
-## Recommended IDE Setup
+RUSSEL is a lightweight Markdown editor built to provide a straightforward and comfortable writing experience. It combines a clean editing interface with a live preview, allowing users to write and review Markdown content in one place.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+The project focuses on simplicity, usability and thoughtful interface design, with an emphasis on smooth interactions and a consistent visual experience.
 
-## Recommended Browser Setup
+## Features
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+- **Live Markdown Preview:** View formatted Markdown content as you write.
+- **Markdown Editing:** Write and edit documents in a dedicated editor.
+- **Copy to Clipboard:** Copy written Markdown content directly from the workspace.
+- **File Export:** Download documents in `.md` format.
+- **Editor Controls:** Clear the current workspace when starting a new document.
+- **Responsive Interface:** A layout designed to work across different screen sizes.
+- **Animated UI:** Subtle transitions and animations that contribute to the overall experience.
 
-## Customize configuration
+## Technologies
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+| Technology | Purpose |
+|---|---|
+| Vue 3 | Frontend framework |
+| Vite | Development environment and build tooling |
+| JavaScript | Application logic |
+| HTML5 | Application structure |
+| CSS3 | Styling, layout and animations |
+| Marked | Markdown parsing |
+| DOMPurify | HTML sanitisation |
 
-## Project Setup
+## Project Structure
 
-```sh
+```text
+RUSSEL/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── AppHeader.vue
+│   │   ├── MarkdownEditor.vue
+│   │   └── MarkdownPreview.vue
+│   ├── App.vue
+│   └── main.js
+├── index.html
+├── package.json
+├── package-lock.json
+└── README.md
+```
+
+## Installation
+
+To run RUSSEL locally, follow the steps below.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ishanthbattula-design/RUSSEL.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd RUSSEL
+```
+
+### 3. Install dependencies
+
+```bash
 npm install
 ```
 
-### Compile and Hot-Reload for Development
+### 4. Start the development server
 
-```sh
+```bash
 npm run dev
 ```
 
-### Compile and Minify for Production
+Vite will provide a local development address, usually:
 
-```sh
+```text
+http://localhost:5173
+```
+
+Open this address in your browser to access the application.
+
+## Production Build
+
+To generate an optimised production build, run:
+
+```bash
 npm run build
 ```
-RUSSEL is a modern, animated Markdown workspace built with Vue 3 and Vite. It provides a clean writing environment with a live Markdown preview, allowing users to write, edit, copy, and download their documents with ease.
+
+To preview the production build locally:
+
+```bash
+npm run preview
+```
+
+The generated production files will be available in the `dist` directory.
+
+## Design Approach
+
+RUSSEL follows a minimal visual design built around natural beige and green tones.
+
+The interface prioritises readability, clear organisation and ease of use. Animations and transitions are used to improve the overall experience without distracting from the primary purpose of the application: writing.
+
+## Future Development
+
+Potential improvements include:
+
+- Support for multiple documents.
+- Automatic document saving.
+- Additional editor customisation options.
+- Expanded Markdown formatting tools.
+- Support for additional export formats.
+
+## Author
+
+**Ishanth Battula**
+
+GitHub: [ishanthbattula-design](https://github.com/ishanthbattula-design)
+
+## License
+
+No open-source licence has currently been specified for this project.
+
+---
+
+RUSSEL is an independent web development project focused on creating a practical and accessible Markdown writing experience.
